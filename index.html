@@ -291,11 +291,12 @@
   .skill-card:hover::before { transform: scaleX(1); }
   .skill-icon {
     width: 40px; height: 40px;
-    background: rgba(59,130,246,0.12);
+    background: rgba(59,130,246,0.15);
     border-radius: 4px;
     display: flex; align-items: center; justify-content: center;
     margin-bottom: 1.2rem;
     font-size: 1.2rem;
+    color: #60a5fa;
   }
   .skill-name {
     font-size: 0.75rem;
@@ -562,7 +563,7 @@
     <li><a href="#skills">Skills</a></li>
     <li><a href="#projects">Projects</a></li>
     <li><a href="#education">Education</a></li>
-    <li><a href="Steve_Baretto_Resume_Improved.pdf" download>Resume ↓</a></li>
+    
     <li><a href="#contact">Contact</a></li>
   </ul>
 </nav>
@@ -673,7 +674,6 @@
         <div class="skill-tags">
           <span class="skill-tag">Linux</span>
           <span class="skill-tag">Ubuntu</span>
-          <span class="skill-tag">CentOS</span>
         </div>
       </div>
     </div>
@@ -783,10 +783,13 @@
             <span style="font-size: 0.82rem; color: rgba(255,255,255,0.75); background: rgba(255,255,255,0.07); padding: 0.35rem 0.8rem; border-radius: 2px;">Konkani</span>
           </div>
         </div>
+
       </div>
     </div>
   </div>
 </section>
+
+
 
 <!-- CONTACT -->
 <section class="contact-section" id="contact">
@@ -820,13 +823,7 @@
               <div class="contact-link-value">stevebaretto68-lgtm</div>
             </div>
           </a>
-          <div class="contact-link" style="cursor: default;">
-            <div class="contact-link-icon">&#9679;</div>
-            <div>
-              <div class="contact-link-label">Phone</div>
-              <div class="contact-link-value">+91 9113251013</div>
-            </div>
-          </div>
+
         </div>
       </div>
       <div class="contact-form-wrap reveal">
@@ -882,14 +879,6 @@ const observer = new IntersectionObserver(entries => {
 }, { threshold: 0.1 });
 document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
-function handleSubmit(btn) {
-  btn.textContent = 'Message Sent ✓';
-  btn.style.background = '#0d9488';
-  setTimeout(() => {
-    btn.textContent = 'Send Message →';
-    btn.style.background = '';
-  }, 3000);
-}
 </script>
 </body>
 </html>
